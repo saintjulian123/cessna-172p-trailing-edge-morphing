@@ -1,0 +1,30 @@
+source_id,location,type,applicability,sha256
+L01,analysis/cruise_screen.py,legacy candidate,unverified,1874235abd861bac37da9724ea6307c8e2fe5ac93a6f5b9eed4b8a172d9c00d0
+L02,analysis/dec29-cruise-audit.md,legacy candidate,unverified,43af902212bc1acfa19d3974c7858a4b2d0ee6598123d2d57849d9dcbd8c9e2e
+L03,analysis/evidence.md,legacy candidate,unverified,dca0499d630432276c426b8f2bf9a32ac6f3fa95a45872508cc82f6c1c5ad6c2
+L04,analysis/flight-controls.md,legacy candidate,unverified,8bec06915aac38c869bd9a69ab73baf0ddbbfde0231c0a9c0333b9bbd6499c99
+L05,analysis/geometry-aero.md,legacy candidate,unverified,e48a88331adf38d1e2a8bb796cb98af004a012a2270787dcea2c0f3c64246770
+L06,analysis/phase-0-owner-review.md,legacy candidate,unverified,a1becd6888c192c8d936ba28e65275b29aaed22c0bedf66c864d44f0160c2965
+L07,analysis/structures.md,legacy candidate,unverified,ecb4b6eae28fd5fa22939de1b4b5ee2eb55cbd7104302a3bf580aff04f7ff27c
+L08,c172p-batch1-ledger.docx,legacy candidate,unverified,aa96701e902c90f9dd66e3bbd4469f1b3aa2d8db573b1834bcb2c6b5ac43d378
+L09,c172p-batch2-ledger.docx,legacy candidate,unverified,82ec1a8376e4019d72e1684e7d86644e1bb63e4370761127a1706cc1dca60f60
+L10,c172p-batch3-ledger.docx,legacy candidate,unverified,6cabe866a806866c9e4ea175c174d61c0f702d61f93749001e334f683a83a2dd
+L11,cessna-172p-active-camber-simulation-blueprint (1).docx,legacy candidate,unverified,b3d8ebf922aa5a87a1061df83131cd56b6fdbe38d2f78a34dee13c42702fb23a
+L12,Cessna172_Morphing_Trailing_Edge_Portfolio_Framework.pdf,legacy candidate,unverified,0d86d1b1888ce5cad89032a2f3b882c992bf5788bdbd04c8ee6b6917b6aa899f
+L13,Morphing_Trailing_Edge_Study_Guide-v2.pdf,legacy candidate,unverified,5459505b3541aae089d6afcb97d783e3dac97e8dd4429640310d6775ab19d8bf
+REF01,legacy-control-study,read only,implementation reference,
+POH01,https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-172P.pdf,handbook lead,verify revision,
+T001-POH,https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-172P.pdf,Cessna POH PDF (POH01),"1981 Model 172P D1192R2-13PH 1 Oct 1994 | PDF 1–6, 10–15, 52–58, 75, 77–78",8dd9cfd6482430d2bee77625b3e5b8b3dc3e9be878b461c88ba4a80f8e7c7ee9
+T001-PH,https://vliegclubhilversum.nl/documents/2019/01/manual-PH-DON.pdf,Cessna POH/AFM PDF,"1981 Model 172P PH-DON copy Rev 2 1 Oct 1994 | i, iii, 6-13–6-15, 7-10",
+T001-FAA,https://drs.faa.gov/api/content/alf/6570f548-f7a0-42dc-8bf5-d7941aee0fed,FAA TCDS 3A12,"Rev 89 15 Sep 2026 | cover, IX–X pp. 13–15, pp. 16–17, 24",
+T001-OLD,https://static1.squarespace.com/static/62deb7e2b93fd43f14999174/t/6599e5c87836097390e8da61/1704584648543/3A12_Rev86.pdf,FAA TCDS 3A12 archive,Rev 86 21 Jul 2021 | IX p. 14,
+T001-NZ,https://www.aviation.govt.nz/assets/aircraft/type-acceptance-reports/cessna-172-series.pdf,NZ CAA TAR 96/15,Rev 3 28 Sep 2018 | p. 8 Flight Manual (5),
+T002-P,https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-172P.pdf,Cessna POH/AFM,1981 172P D1192-13PH Rev 2 1 Oct 1994 pp 1-2 to 1-5 and 2-7,8dd9cfd6482430d2bee77625b3e5b8b3dc3e9be878b461c88ba4a80f8e7c7ee9
+T002-M,https://www.aeroelectric.com/Reference_Docs/Cessna/cessna-maintenance-manuals/Cessna_172_1977-1986_MM_D2065-3-13.pdf,Cessna Service Manual,1977 through 1986 Model 172 series D2065-3-13 Rev 3 1 Jul 1995 sections 1/4/6/7/18,36fd7dac636d102cd29d991de32d929be3ac03af6cc575e55d2402445abac4c2
+T002-C,https://www.researchgate.net/publication/353752543_Cessna_172_Flight_Simulation_Data,M M Cel Cessna 172 Flight Simulation Data,2019-12-14 pp 7-9 and 20 and bibliography,
+T002-L,c172p-batch1-ledger.docx,Project ledger,Batch 1 sections on geometry and longitudinal equilibrium,
+T003-P,https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-172P.pdf,Cessna POH/AFM,1981 172P D1192-13PH Rev 2 1994-10-01 PDF 6 8 11-12 53 55 77,8dd9cfd6482430d2bee77625b3e5b8b3dc3e9be878b461c88ba4a80f8e7c7ee9
+T004-P,https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-172P.pdf,D1192R2-13PH Rev 2 1994-10-01,1981 standard normal category,8dd9cfd6482430d2bee77625b3e5b8b3dc3e9be878b461c88ba4a80f8e7c7ee9
+T004-N,data/new/172p_poh.pdf,172P mixed edition scan,printed tables only,36ca1f0b7fdf6b26f8991adf2cdbba7e84b3bc2454aa44a136b97c1f252d988c
+T004-C,https://www.cdc.gov/nchs/data/series/sr_03/sr03-050.pdf,NCHS Series 3 No 50,Table 3 US adults 2021-23,
+T004-M,https://wwwn.cdc.gov/nchs/data/nhanes/public/2021/manuals/2021-Anthropometry-Procedures-Manual-508.pdf,NHANES 2021,Anthropometry 3-9 PDF 37,

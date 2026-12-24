@@ -1,5 +1,7 @@
 # Can adaptive camber pay for itself in cruise?
 
+**[Python source](src/morphing/) · [All eight notebooks](notebooks/) · [Code by topic](#where-to-find-the-python-code) · [Run the analysis](#run-the-analysis)**
+
 **[Read the 53-page report](Report.pdf)** · [Design example, pp. 26–27](Report.pdf#page=26) · [Assumptions](assumptions.csv) · [Figure sources](figure-manifest.csv) · [Equation register](sources/equation-register.md)
 
 I’m [Julian Nthoyiwa](https://github.com/saintjulian123). I recently graduated with a BEng in Mechanical Engineering, and I’m new to aerospace. This project started with a question I couldn’t quite leave alone. As an aircraft burns fuel and gets lighter, would it help to change the curvature of its wings?
@@ -37,6 +39,41 @@ In my model, the design covered **93.5%** of its estimated penalties. With every
 At fixed loading, four of fourteen cruise conditions retained a positive margin after the C1 surface and electrical charges. The largest was **3.41 W** at 10,000 ft and the 2,300 rpm handbook reference. That margin still has to cover equipment mass and shape errors. In the mixed comparison, all twelve primary C1–C3 estimates that met the loading constraints showed a deficit.
 
 These comparisons use different fixed shapes. The [operating-point records](data/opportunity.csv) identify each group. In the [staged results](data/stages.csv), keep the comparison basis, support and feasibility flags with the values. Missing results are not zero.
+
+## Where to find the Python code
+
+| What I modelled | Open the code |
+|---|---|
+| Inputs, cruise conditions and coordinate systems | [inputs.py](src/morphing/inputs.py) · [cruise.py](src/morphing/cruise.py) · [frames.py](src/morphing/frames.py) |
+| Aircraft mass and centre of gravity | [loading.py](src/morphing/loading.py) · [loadcases.py](src/morphing/loadcases.py) · [loadfigures.py](src/morphing/loadfigures.py) |
+| Wing geometry and reference dimensions | [geometry.py](src/morphing/geometry.py) |
+| Aerodynamics, trim and beam mechanics | [01–04 notebook cells](#follow-the-calculations) · [shared calculations](tasks/NB901/candidate/integrated/interfaces.py) |
+| Fixed versus adaptive camber | [grid search](tasks/NB011/candidate/grid.py) · [installed comparison](tasks/NB011/candidate/installed.py) · [pressure checks](tasks/NB011/candidate/pressure05.py) |
+| System penalties and break-even | [model.py](tasks/NB012/candidate/model.py) · [physics.py](tasks/NB012/candidate/extension/physics.py) · [design maps](tasks/NB012/candidate/extension/maps.py) |
+| Report figures | [figures.py](figures.py) |
+
+## Follow the calculations
+
+- [00 Aircraft Requirements and Operating Conditions](notebooks/Recovered_00_Aircraft_Requirements_and_Operating_Conditions.ipynb)
+- [01 aircraft geometry and baseline aerodynamics](notebooks/01_aircraft_geometry_and_baseline_aerodynamics.ipynb)
+- [02 Trailing Edge Morphing](notebooks/02_Trailing_Edge_Morphing.ipynb)
+- [03 Trim and Longitudinal Stability](notebooks/03_Trim_and_Longitudinal_Stability.ipynb)
+- [04 Structural Mechanics](notebooks/04_Structural_Mechanics.ipynb)
+- [05 Camber Comparison](notebooks/05_Camber_Comparison.ipynb)
+- [06 Mechanical Break Even](notebooks/06_Mechanical_Break_Even.ipynb)
+- [06 extension](notebooks/06_extension.ipynb)
+
+The [Python modules](src/morphing/) cover inputs, frames, geometry and loading. The [notebook helpers and numerical inputs](tasks/) cover the later comparisons. The notebooks replay the analysis from saved solver tables. This includes the trim and pressure records used in the calculations. It does not regenerate the original aerodynamic solver campaigns.
+
+### Run the analysis
+
+For a clean replay on Windows with Python 3.13, run these commands from the repository root. The [runner](replay.py) uses a fresh kernel for each notebook and writes results to replay-output/notebooks/. Move that output folder before repeating the run.
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-notebooks.txt
+.\.venv\Scripts\python.exe replay.py
+```
 
 ## How the model works
 
