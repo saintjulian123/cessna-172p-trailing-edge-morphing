@@ -1,0 +1,15 @@
+Figure,Title,Input in data/ or equation,Script,Command,Asset
+1,Planform and span weighting,"Appendix A3, A7",figures.py,python figures.py,fig01.svg
+2,Spine displacement and work coordinate,"M3, M7–M10, A6",figures.py,python figures.py,fig02.svg
+3,Trim response at AP1,tasks/NB009/candidate/handoff04.csv,figures.py,python figures.py,fig03.svg
+4,Controlled loading and CG,opportunity.csv,figures.py,python figures.py,fig04.svg
+5,Stock-rest power partition,mass.csv,figures.py,python figures.py,fig05.svg
+6,AP1 required gain and available power,"ratios.csv, mass.csv, E7",figures.py,python figures.py,fig06.svg
+7,Finite mass sensitivity,mass.csv,figures.py,python figures.py,fig07.svg
+8,Illustrative shifted polars,"E7, ratios.csv AP1 C1 offset",figures.py,python figures.py,fig08.svg
+9,Inverse mass allowance,"E7 linear, ratios.csv, mass.csv",figures.py,python figures.py,fig09.svg
+10,Environmental opportunity and allowance,stages.csv,figures.py,python figures.py,fig10.svg
+11,Loading-admissible estimates,ratios.csv,figures.py,python figures.py,fig11.svg
+12,Unity contours at fixed surface cost,"ratios.csv, mass.csv, E10",figures.py,python figures.py,fig12.svg
+13,Two sources of aerodynamic gain,tasks/NB009/candidate/paired901.csv,figures.py,python figures.py,fig13.svg
+14,Conversion and assumed power differences,"ratios.csv, paired_stress.csv",figures.py,python figures.py,fig14.svg

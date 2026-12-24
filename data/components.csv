@@ -1,0 +1,28 @@
+design,part,kg,arm,moment
+C1, P16 ,0.19,1.8,0.342
+C1, Mounts ,0.1,1.8,0.18000000000000002
+C1, Linkages ,0.12,2.0,0.24
+C1, Local reinforcement ,0.1,1.8,0.18000000000000002
+C1, Differential compliant support ,0.06,2.0,0.12
+C1, Wiring and protection ,0.08,1.4,0.11199999999999999
+C1, Controller and conversion ,0.08,0.6,0.048
+C1, Extra sensors ,0.02,2.0,0.04
+C1, Fasteners and allowance ,0.05,1.9,0.095
+C2, P16 ,0.19,1.8,0.342
+C2, Mounts ,0.2,1.8,0.36000000000000004
+C2, Linkages ,0.3,2.0,0.6
+C2, Local reinforcement ,0.25,1.8,0.45
+C2, Differential compliant support ,0.15,2.0,0.3
+C2, Wiring and protection ,0.15,1.4,0.21
+C2, Controller and conversion ,0.18,0.6,0.108
+C2, Extra sensors ,0.06,2.0,0.12
+C2, Fasteners and allowance ,0.12,1.9,0.22799999999999998
+C3, P16 ,0.38,1.8,0.684
+C3, Mounts ,0.4,1.8,0.7200000000000001
+C3, Linkages ,0.55,2.0,1.1
+C3, Local reinforcement ,0.45,1.8,0.81
+C3, Differential compliant support ,0.3,2.0,0.6
+C3, Wiring and protection ,0.25,1.4,0.35
+C3, Controller and conversion ,0.3,0.6,0.18
+C3, Extra sensors ,0.12,2.0,0.24
+C3, Fasteners and allowance ,0.25,1.9,0.475

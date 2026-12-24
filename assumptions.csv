@@ -1,0 +1,65 @@
+ID,Physical quantity,Symbol,Reference,SI unit,Lower,Upper,Classification,Source,Reason,Model,Effect,Limitation
+S01,Basic empty mass,m₀,665.420,kg,—,—,POH sample,P8 Fig 6-5,Handbook example,Loading,Payload depends on empty mass,Individual mass is unknown
+S02,Empty moment,J₀,660.167,kg m,—,—,POH sample,P8 Fig 6-5,Paired sample moment,Loading,Equipment position sets trim arm,Specific to sample
+S03,Fuel station,x_f,1.2192,m,—,—,Handbook,P0 D019,Fuel leaves at tank station,Loading,CG moves during depletion,Tank location assumed
+S04,Fuel volume,V_f,0.07571,m³,0,0.15142,Design case,P0 D019,Common 20 US gal load,Loading,Restricts attainable CG,Bounds denote endpoints
+S05,Airborne mass,m,956.802,kg,824.982,1088.622,Reconstruction,P0 D019,Feasible payloads,Mass series,Lift varies with weight,Upper case has no reserve mass
+S06,Shared CG,x,1.095628,m,—,—,Reconstruction,P0 D019,Constant CG,Mass series,Isolates mass effect,Changed arms alter feasibility
+S07,CG series,x,1.096745,m,0.99207,1.20142,Reconstruction,P5,Constant mass,CG series,Isolates trim response,Mesh changes reverse the sign
+S08,Gravity,g,9.80665,m/s²,—,—,Convention,P0 M1,Constant acceleration,Trim,Converts mass to required lift,No gravity variation
+S09,Area,S,16.165129,m²,—,—,Reference,P1 A4,Common force reference,Forces,Determines watts per count,Uses reference area
+S10,Physical MAC,c̄,1.506695,m,—,—,Derived,P1 A4,Integrated panel chords,Stability,Normalises static margin,Nominal planform only
+S11,Root incidence,i,0.02618,rad,—,—,Reconstruction,P1 A3,Root section orientation,Wing,Sets local incidence,No aircraft survey
+S12,Washout,Δi,−0.05236,rad,—,—,Adopted,P1 A3,Lower tip incidence,Wing,Redistributes lift,Unloaded geometry
+S13,Dihedral,Γ,0.03025,rad,—,—,Reconstruction,P1 A3,Spanwise height,Wing,Changes load arms,Nominal geometry
+S14,Onset,ξₘ,0.70,1,—,—,Design,P2 M3,Fixed forward contour,C70,Limits leverage,Shape control unproven
+S15,Blend,h_w,0.3048,m,0.3048,0.4572,Design,P2 A7,Smooth span transition,C70,Changes skin strain,Wrinkling unresolved
+S16,Reference chord,c_r,1.4732,m,—,—,Derived,P1 M1,Area divided by span,Aero,Sets reference Reynolds number,Differs from physical mean aerodynamic chord
+S17,Span spacing,Δy,0.0375,m,0.0375,0.075,Numerical,P3 paired901,Same settings on both meshes,Trim,Tests sign sensitivity,No total error bound
+S18,Pressure limit,P10–12,0.01,1,—,—,Numerical,P4 A9,Pressure consistency,Pressure,AP5 inverse fails,Physical accuracy unknown
+S19,Elevator travel,δₑ,Trimmed,rad,−0.4887,0.4014,Model limit,P3 A5,Stops excluded,Trim,Restricts trim range,Moment response also matters
+S20,Spine modulus,E,18.6e9,Pa,15.2e9,20.46e9,Material proxy,H G10,Longitudinal material proxy,Beam,Controls reaction force,Fibre orientation unverified
+S21,Spine thickness,t_b,0.002,m,0.0018,0.0022,Design,H M7,Thin laminate,Beam,Stiffness scales with thickness cubed,Actual thickness unknown
+S22,Spine width,b_s,0.025,m,—,—,Design,P4 M7,Rectangular strip,Beam,Stiffness scales with width,Attachment flexibility unknown
+S23,Spines per side,n,6,1,—,—,Design,P4 M8,Six bending members per side,Beam,Reactions sum across ribs,Load distribution unverified
+S24,Spine density,ρ_b,1820,kg/m³,—,—,Proxy,H G10,Material density estimate,Structure,Common mass cancels only for identical parts,Assembly inventory unknown
+S25,Flexural reference,σ,379e6,Pa,—,—,Provisional,H G10,Provisional strength comparison,Beam,Sets a stress reference,No design allowable
+S26,Skin thickness,t_s,0.0005,m,0.0005,0.0015,Assumed,H A13,Membrane approximation,Skin,Adds mass and deformation work,Could reverse the gain
+S27,Skin modulus,E_s,4.56e6,Pa,2.28e6,9.12e6,Analogy,H A13,Prototype analogy,Skin,Increases required effort,Excluded from M10
+S28,Skin density,ρ_s,1080,kg/m³,—,—,Proxy,H Dragon Skin,Mass estimate only,Skin,Changes differential mass,Modulus specified separately
+S29,Bending rigidity,EI,1e7,N m²,5e6,2e7,Exploratory,H A14,Unknown wing-box stiffness,Elastic,Controls deflection,No ground measurement
+S30,Torsion rigidity,GJ,1e6,N m²,5e5,2e6,Exploratory,H A14,Range of twist responses,Elastic,Changes trim,May reverse the balance
+S31,Support fraction,a_s/(b/2),0.60,1,—,—,Proxy,P4 A14,Idealised strut,Elastic,Redistributes bending moment,Joint behaviour unknown
+S32,Drive stiffness,K_d,1e5,J,1e4,1e6,Assumed,H M10,Compliance in series,Biased,Allows tracking error,Assembly stiffness unmeasured
+S33,Drive count,n_a,2,1,2,4,Design,H P16,One drive per wing,C2,Load sharing assumed,Synchronisation under load untested
+S34,Motion ratio,r_d,1,1,0.5,4,Exploratory,H M11,Mechanical advantage,Drive,More travel reduces force,C1 full excursion exceeds stroke
+S35,Rated stroke,x_a,0.05,m,—,—,Catalogue,9 P16,Catalogue travel,Drive,Excludes full C1 movement,Usable stop clearance unknown
+S36,Backlash,Δx,0.0003,m,—,—,Catalogue,9 H,Position uncertainty,Drive,Backlash changes shape,Independence from repeatability error unproven
+S37,Link efficiency,η_l,0.80,1,0.60,0.95,Assumed,H M11,Joint friction,Force,Raises motor force,Preload unknown
+S38,Motor efficiency,η_m,0.50,1,0.30,0.70,Assumed,H,Assumed motor losses,Motion,Raises input energy,No measured current history
+S39,Screw efficiency,η_t,0.40,1,0.20,0.60,Assumed,H,Screw friction,Motion,Affects retention,Reversal under load untested
+S40,DC efficiency,η_DC,0.90,1,0.80,0.95,Assumed,H,Electrical conversion,Motion,Raises demand,Bus event energy already includes this loss
+S41,Propulsive slope,pΔ,0.75,1,0.60,0.90,Assumed,H A15,No propeller map,E6,Scales electrical penalty,Variation alone leaves AP1 C1 negative
+S42,Generation slope,yΔ,0.55,1,0.40,0.70,Analogy,H 10,"Belt, machine and wiring losses",E6,Scales electrical penalty,Cruise efficiency unknown
+S43,Net equipment,d,1.60,kg,0.80,3.00,Budget,P6 App D,Additional components,C1–3,Can reverse the result,Neither assembly weighed
+S44,Benchmark arm,r,2,m,—,—,Assumed,P4 M2,C5 mass at assumed station,C5,Sets loading path for N,C1 has a different arm
+S45,Surface counts,n_D,0.10,10⁻⁴,0.02,1.00,Exploratory,H E6,Unmeasured seam drag,C1–3,May reverse the result,Matched surface data absent
+S46,Auxiliary power,P_aux,1,W,0.5,3,Budget,H E6,Control and monitoring,C1–3,Continuous demand,Bus current unknown
+S47,Hold power,P_hold,0,W,0,5,Conditional,H E6,Mechanical retention assumed,C1–3,Powered holding raises demand,Vibration response unknown
+S48,Paired event,E_b,10,J,10,50,Budget,H E6,Assumed adjustment energy,C1–3,Average depends on interval,No integrated bus record
+S49,Event rate,f,0.001111,1/s,0.000556,0.003333,Scenario,H E6,Cruise adjustments,C1–3,Sets average demand,No duty history
+S50,Removal credit,d_rem,0,kg,—,—,Accounting,P6 M2,No removal inventory,C1–3,A credit could reverse the result,Removed mass and arm both unknown
+S51,Further tracking,P_tr,0,W,—,—,Optimistic,P6 E6,Pre-shaped equilibrium,C1–3,Further tracking loss reduces gain,Loaded path untested
+S52,Mass slope AP1,N,11.6975,W/kg,—,—,Secant,P6 E5,No C1-specific slope,Transfer,Controls equality mass,C3 requires extrapolation
+S53,Net target,t,0,1,0,0.05,Decision,P6 E9,Equality as reference,Threshold,Stronger targets fail,2% provisional
+S54,Assumed error,U_B,1,W,—,—,Exploratory,P6 E11,Illustrative error,AP1,Can reverse AP1 C1,No confidence level
+S55,State weights,w,1 per state,1,—,—,Assumed,P5 M12,No flight frequencies,Mean,Weights affect the mean,Worst case unaffected
+S56,Extra losses,P_u,0,W,—,—,Optimistic,P6 E6,Other interface losses,C1–3,Positive losses reduce margin,Combined effect unmeasured
+S57,Shared structure,m_s,2.47495,kg,—,—,Assumed,H,Identical spines and skin,C1–3,Common mass cancels,Fixed assembly mass unverified
+S58,Fuel density,ρ_f,719,kg/m³,—,—,POH,P0 H,6 lb per US gallon,Depletion,Determines fuel mass history,Actual density unknown
+S59,Drive mass,m_a,0.095,kg,—,—,Catalogue,9 P16,Catalogue unit mass,C1–3,Sets drive contribution,Mounts counted separately
+S60,Propeller diameter,D_p,1.905,m,1.8796,1.905,Handbook,H A15,Nominal and repair limit,Propeller,Sets advance ratio,Performance map unavailable
+S61,Power reference,V,55.0478,m/s,—,—,POH,P0,107 kt true airspeed,Mass series,Sets dynamic pressure and drag,No mission weighting
+S62,Transition factor,Ncrit,9,1,—,—,Numerical,P1 sections,Transition model,Section,Affects section drag,No seam measurements
+S63,Amplitude limit,η,0,1,−0.020,0.020,Design,P2 M3,Prescribed command range,Rigid,Bounds search,Travel remains a separate constraint
+S64,Motion energy factor,η_path,0.144,1,—,—,Derived,H M11,Product of four efficiencies,Motion,Converts positive work to bus energy,Excluded for events already expressed at the bus

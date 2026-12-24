@@ -1,0 +1,6 @@
+design,dm,moment_delta,N,ratio,hold,aux,event,rate,counts,rest,bus,source
+C1,0.8,1.357,2.0,2.0,0.0,0.5,15.0,2.0,0.02,biased,0.5083333333333333,handover §6 kg kg·m drives ratio W W J /h aircraft counts
+C2,1.6,2.718,2.0,1.0,0.0,1.0,10.0,4.0,0.1,biased,1.011111111111111,handover §6 kg kg·m drives ratio W W J /h aircraft counts
+C3,3.0,5.159,4.0,1.0,5.0,3.0,50.0,12.0,1.0,biased,8.166666666666666,handover §6 kg kg·m drives ratio W W J /h aircraft counts
+C4,0.0,0.0,,,0.0,0.0,0.0,0.0,0.0,biased,0.0,handover §6 kg kg·m drives ratio W W J /h aircraft counts
+C5,2.65,5.3,,,,,,,,stock,,handover §6 kg kg·m drives ratio W W J /h aircraft counts

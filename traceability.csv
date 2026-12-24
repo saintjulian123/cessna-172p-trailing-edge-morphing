@@ -1,0 +1,140 @@
+Locator,Claim,Source,Condition
+E1,Power available for adjustment,NB011/comparisons.csv,Matched comparator and trim
+M1,Flight regime,src/morphing/cruise.py,"Dry air, level flight"
+M2,Mass and CG update,"src/morphing/loading.py, NB012/signed.csv",Consistent datum and manifest
+M3,Imposed displacement,"NB008/core.py shape, NB901/analytic_family.py analytic",Symmetric C70
+M4,Pressure and loads,"NB007/baseline.py, NB008/loads.py",Local versus reference q
+M5,Trim closure,"NB009/air.py solve, NB901/bridge04.py trim04",Horizontal thrust at CG
+M6,Restoring slope,NB901/authority.py,"Locked controls, nonzero lift slope"
+M7,Spine energy,NB010/model.py beam,"Small slopes, slender beam"
+M8,Two-wing stiffness,NB901/integrated/nb4.py M02,"Prescribed shape, uncoupled skin"
+M9,Pressure virtual work,"NB008/loads.py, NB901/pressure901.py",Frozen pressure variation
+M10,Finite-drive equilibrium,"NB901/integrated/nb4.py M07, NB011/inverse.csv",Supported pressure and twist
+M11,Travel and movement work,"NB010/structure.py, NB012/transmission.csv","Equal sharing, ideal transmission"
+M12,Common-position design,NB011/grid.py scores,Complete compatible state set
+E2,Lift-dependent power,X/physics.py polar_power,Frozen quadratic polar
+E3,Finite mass cost,X/physics.py mass_increment,Adaptive coefficients
+E4,Fixed normalization and own elasticity,"X/mass.csv, X/synthetic.csv",Positive matched powers
+E5,Matched finite sensitivities,X/physics.py secant_compare,"2.65 kg at 2 m, sampled basis"
+E6,Common useful-power basis,X/physics.py charges,"Incremental efficiencies, unique costs"
+E7,Forward threshold,X/boundaries.csv,Frozen shape and costs
+E8,Signed benefit,X/physics.py balance,Consistent endpoints
+M13,Residual resource budgets,NB012/signed.csv,One variable at a time
+E9,Allowable net mass,X/physics.py inverse_cap,"Increasing branch, see A17"
+M14,AP1 C1 crossing,"X/inverse_limits.csv, X/ratios.csv","Borrowed slope, conditional"
+E10,Ratio of gain to required power,X/physics.py safe_ratio,Complete positive denominator
+E11,Paired sign bounds,X/paired_stress.csv,Joint scenarios only
+A1,State reconstruction,src/morphing/cruise.py,Troposphere
+A2,Loading limits,"src/morphing/loadcases.py, NB012/operations.csv",Known fuel station
+A3,G3-214 model,NB007/baseline.py stations,Nominal geometry
+A4,Physical MAC,src/morphing/geometry.py panels,Projected linear panels
+A5,NACA section generator,"NB007/sections.py profile, NB008/core.py shape",Finite trailing edge
+A6,Candidate shape family,NB008/core.py poly,Prescribed boundary conditions
+A7,Blend and regularity,"NB008/core.py W, geometry02.py check",Local material coordinates
+A8,Strip closure,"NB007/baseline.py, NB009/air.py direct",Solver foundation
+A9,Pressure work quadrature,"NB008/loads.py, NB901/integrated/nb4.py",Symmetric strips
+A10,Loaded retrim,NB901/bridge04.py trim04,Independent residual checks
+A11,Rigid modes,"NB009/modes.py matrix, NB901/rate901.py","Frozen trim, linear perturbations"
+A12,Beam resultants and stress,NB010/structure.py fixtures,Small strain
+A13,Skin energy screen,NB010/structure.py skin,No preload or coupling
+A14,Whole-wing proxy,NB010/couple.py wing_response,Assumed arm and rigidity
+A15,Shaft conversion,"06 handover §4, X/physics.py charges","Analytical origin, scenario slopes only"
+A16,Charge partition,"NB011/installed.csv, NB012/signed.csv",Same endpoints
+A17,Nonmonotone inverse,X/physics.py inverse_cap,Convex quadratic
+A18,Resolution requirement,X/paired_stress.csv,Statistical identity explanatory only
+Figure 1,Planform and span weighting,"Appendix A3, A7",figures.py
+Figure 2,Spine displacement and work coordinate,"M3, M7–M10, A6",figures.py
+Figure 3,Trim response at AP1,tasks/NB009/candidate/handoff04.csv,figures.py
+Figure 4,Controlled loading and CG,opportunity.csv,figures.py
+Figure 5,Stock-rest power partition,mass.csv,figures.py
+Figure 6,AP1 required gain and available power,"ratios.csv, mass.csv, E7",figures.py
+Figure 7,Finite mass sensitivity,mass.csv,figures.py
+Figure 8,Illustrative shifted polars,"E7, ratios.csv AP1 C1 offset",figures.py
+Figure 9,Inverse mass allowance,"E7 linear, ratios.csv, mass.csv",figures.py
+Figure 10,Environmental opportunity and allowance,stages.csv,figures.py
+Figure 11,Loading-admissible estimates,ratios.csv,figures.py
+Figure 12,Unity contours at fixed surface cost,"ratios.csv, mass.csv, E10",figures.py
+Figure 13,Two sources of aerodynamic gain,tasks/NB009/candidate/paired901.csv,figures.py
+Figure 14,Conversion and assumed power differences,"ratios.csv, paired_stress.csv",figures.py
+"§5, C",14.321231436988455 W,opportunity.csv,anchors/ISA-4000-2500/824.9821756/1.058799588
+"§5, C",6.109158175539051 W,opportunity.csv,anchors/ISA-2000-2400/956.8019318/1.096745885
+"§5, C",2.509579697274603 W,opportunity.csv,anchors/ISA-6000-2400/956.8019318/1.096745885
+"§5, C",0.033798527452745475 W,opportunity.csv,anchors/ISA-8000-2400/1022.7118099/1.184681359
+"§5, C",14.321231727262784 W,opportunity.csv,anchors/ISA-10000-2300/1088.6216880/1.137750736
+"§5, C",4.143874407607655 W,opportunity.csv,anchors/ISA-2000-2500/1088.6216880/1.137750736
+"§5, C",0.007507227273890749 W,opportunity.csv,cg/ISA-6000-2400/956.8019318/0.992071769
+"§5, C",0.005312183246132918 W,opportunity.csv,cg/ISA-6000-2400/956.8019318/1.013006592
+"§5, C",8.151379006449133e-05 W,opportunity.csv,cg/ISA-6000-2400/956.8019318/1.096745885
+"§5, C",0.00433106431592023 W,opportunity.csv,cg/ISA-6000-2400/956.8019318/1.180485177
+"§5, C",0.007511201161833014 W,opportunity.csv,cg/ISA-6000-2400/956.8019318/1.201420000
+"§5, C",2.0073692694859346 W,opportunity.csv,environment/ISA-2000-2300/956.8019318/1.095628318
+"§5, C",4.525888510186633 W,opportunity.csv,environment/ISA-2000-2400/956.8019318/1.095628318
+"§5, C",0.7115183962014271 W,opportunity.csv,environment/ISA-4000-2300/956.8019318/1.095628318
+"§5, C",3.1581376389294746 W,opportunity.csv,environment/ISA-4000-2400/956.8019318/1.095628318
+"§5, C",5.980392987672531 W,opportunity.csv,environment/ISA-4000-2500/956.8019318/1.095628318
+"§5, C",0.0006873522434034385 W,opportunity.csv,environment/ISA-6000-2300/956.8019318/1.095628318
+"§5, C",1.5997976952785393 W,opportunity.csv,environment/ISA-6000-2400/956.8019318/1.095628318
+"§5, C",4.455432557631866 W,opportunity.csv,environment/ISA-6000-2500/956.8019318/1.095628318
+"§5, C",1.232168815957266 W,opportunity.csv,environment/ISA-8000-2300/956.8019318/1.095628318
+"§5, C",0.20711177728662733 W,opportunity.csv,environment/ISA-8000-2400/956.8019318/1.095628318
+"§5, C",2.693125236815831 W,opportunity.csv,environment/ISA-8000-2500/956.8019318/1.095628318
+"§5, C",5.980910212885647 W,opportunity.csv,environment/ISA-10000-2300/956.8019318/1.095628318
+"§5, C",0.4013353488553548 W,opportunity.csv,environment/ISA-10000-2400/956.8019318/1.095628318
+"§5, C",0.7840048444850254 W,opportunity.csv,environment/ISA-10000-2500/956.8019318/1.095628318
+"§5, C",1.9724024958559312 W,opportunity.csv,mass/ISA-6000-2400/824.9821756/1.095628318
+"§5, C",0.6781354962222395 W,opportunity.csv,mass/ISA-6000-2400/890.8920537/1.095628318
+"§5, C",0.023996232048375532 W,opportunity.csv,mass/ISA-6000-2400/956.8019318/1.095628318
+"§5, C",0.35745582584058866 W,opportunity.csv,mass/ISA-6000-2400/1022.7118099/1.095628318
+"§5, C",1.9707804053323343 W,opportunity.csv,mass/ISA-6000-2400/1088.6216880/1.095628318
+"§7, D","-0.8846658555799927 W, R 0.9349437554339048",ratios.csv,1/C1/ISA-4000-2500/824.9821756/1.058799588 p=.75 y=.55
+"§7, D","-25.11752290781871 W, R 0.3360656335926362",ratios.csv,1/C2/ISA-4000-2500/824.9821756/1.058799588 p=.75 y=.55
+"§7, D","-210.88089285047036 W, R 0.05686096792228065",ratios.csv,1/C3/ISA-4000-2500/824.9821756/1.058799588 p=.75 y=.55
+"§7, D","-10.384137933427008 W, R 0.3204182914778074",ratios.csv,2/C1/ISA-2000-2400/956.8019318/1.096745885 p=.75 y=.55
+"§7, D","-35.53178316324929 W, R 0.12110597649786521",ratios.csv,2/C2/ISA-2000-2400/956.8019318/1.096745885 p=.75 y=.55
+"§7, D","-213.18164759108453 W, R 0.022450954478195697",ratios.csv,2/C3/ISA-2000-2400/956.8019318/1.096745885 p=.75 y=.55
+"§7, D","-14.938622503256077 W, R 0.10720099407690668",ratios.csv,3/C1/ISA-6000-2400/956.8019318/1.096745885 p=.75 y=.55
+"§7, D","-39.94541912072378 W, R 0.04297462901989102",ratios.csv,3/C2/ISA-6000-2400/956.8019318/1.096745885 p=.75 y=.55
+"§7, D","-197.1707368645473 W, R 0.009015299467113025",ratios.csv,3/C3/ISA-6000-2400/956.8019318/1.096745885 p=.75 y=.55
+"§7, D","-19.190099720221678 W, R 0.005806563513475249",ratios.csv,4/C1/ISA-8000-2400/1022.7118099/1.184681359 p=.75 y=.55
+"§7, D","-46.05653407142967 W, R 0.002427608722495592",ratios.csv,4/C2/ISA-8000-2400/1022.7118099/1.184681359 p=.75 y=.55
+"§7, D","-197.5404194304695 W, R 0.000567052424326042",ratios.csv,4/C3/ISA-8000-2400/1022.7118099/1.184681359 p=.75 y=.55
+§5–7,-1.463282523663765 W,stages.csv,environment/ISA-2000-2300/956.8019318/1.095628318 rigid useful W fixed minus best tested
+§5–7,0.5410298466329435 W,stages.csv,environment/ISA-2000-2400/956.8019318/1.095628318 rigid useful W fixed minus best tested
+§5–7,-2.5225551033593163 W,stages.csv,environment/ISA-4000-2300/956.8019318/1.095628318 rigid useful W fixed minus best tested
+§5–7,-0.5512217257212877 W,stages.csv,environment/ISA-4000-2400/956.8019318/1.095628318 rigid useful W fixed minus best tested
+§5–7,1.739892618182324 W,stages.csv,environment/ISA-4000-2500/956.8019318/1.095628318 rigid useful W fixed minus best tested
+§5–7,-3.0143121033236877 W,stages.csv,environment/ISA-6000-2300/956.8019318/1.095628318 rigid useful W fixed minus best tested
+§5–7,-1.8540593468964348 W,stages.csv,environment/ISA-6000-2400/956.8019318/1.095628318 rigid useful W fixed minus best tested
+§5–7,0.5106342666617156 W,stages.csv,environment/ISA-6000-2500/956.8019318/1.095628318 rigid useful W fixed minus best tested
+§5–7,-1.5801647908281817 W,stages.csv,environment/ISA-8000-2300/956.8019318/1.095628318 rigid useful W fixed minus best tested
+§5–7,-3.010013727550737 W,stages.csv,environment/ISA-8000-2400/956.8019318/1.095628318 rigid useful W fixed minus best tested
+§5–7,-0.9773122654253188 W,stages.csv,environment/ISA-8000-2500/956.8019318/1.095628318 rigid useful W fixed minus best tested
+§5–7,3.4138260443505306 W,stages.csv,environment/ISA-10000-2300/956.8019318/1.095628318 rigid useful W fixed minus best tested
+§5–7,-2.596664411178641 W,stages.csv,environment/ISA-10000-2400/956.8019318/1.095628318 rigid useful W fixed minus best tested
+§5–7,-2.632114424627124 W,stages.csv,environment/ISA-10000-2500/956.8019318/1.095628318 rigid useful W fixed minus best tested
+§5–7,-1.481454546319043 W,stages.csv,mass/ISA-6000-2400/824.9821756/1.095628318 rigid useful W fixed minus best tested
+§5–7,-2.7757215459527345 W,stages.csv,mass/ISA-6000-2400/890.8920537/1.095628318 rigid useful W fixed minus best tested
+§5–7,-3.4298608101265984 W,stages.csv,mass/ISA-6000-2400/956.8019318/1.095628318 rigid useful W fixed minus best tested
+§5–7,-3.0964012163343853 W,stages.csv,mass/ISA-6000-2400/1022.7118099/1.095628318 rigid useful W fixed minus best tested
+§5–7,-1.4830766368426398 W,stages.csv,mass/ISA-6000-2400/1088.6216880/1.095628318 rigid useful W fixed minus best tested
+§5–7,-0.8846658555799929 W,stages.csv,1/C1/ISA-4000-2500/824.9821756/1.058799588 elastic refined fixed
+§5–7,-10.384137933427008 W,stages.csv,2/C1/ISA-2000-2400/956.8019318/1.096745885 elastic refined fixed
+§5–7,-14.938622503256079 W,stages.csv,3/C1/ISA-6000-2400/956.8019318/1.096745885 elastic refined fixed
+§5–7,-19.190099720221678 W,stages.csv,4/C1/ISA-8000-2400/1022.7118099/1.184681359 elastic refined fixed
+§5–7, W,stages.csv,5/C1/ISA-10000-2300/1088.6216880/1.137750736 elastic refined fixed
+§5–7,-14.02627915627169 W,stages.csv,6/C1/ISA-2000-2500/1088.6216880/1.137750736 elastic refined fixed
+Table 1,Mixed anchors,data/opportunity.csv,group anchors
+Table 2,Strategy regrets,data/sets.csv and summary.csv,sampled vs refined
+Table 3,Budgets,data/configurations.csv and components.csv,C1 through C5
+Table 4,Positive environmental allowances,data/stages.csv,C1 environment B positive
+Table 5,AP1 limits,data/inverse_limits.csv and signed.csv,one variable frozen others
+§4,Pressure criteria,tasks/NB901/candidate/integrated/nb4.py and data/mass.csv,AP1
+§5,182.27 W and 14.16 W,data/handoff04.csv,AP1 0 -0.005 -0.0075
+§5,Achieved partial balances,data/mass.csv,remaining_before_electric_W AP1–4
+§6,0.7244 kg and 75.6 g,data/inverse_limits.csv,AP1 C1 target zero numerical_kg
+§7,Conversion extrema,data/ratios.csv,AP1 C1 conversion
+§8,Sign reversal,data/paired_stress.csv,AP1 C1 1 W
+Appendix B,Input provenance,assumptions.csv,S01 onwards
+Appendix C,Matched rows,data/opportunity.csv,keep group
+Appendix D,Components and twelve cases,data/components.csv and ratios.csv,reference slopes
+Appendix E,Derivation locators,sources/equation-register.md,43 equation IDs

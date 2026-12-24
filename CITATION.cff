@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the study."
+title: "Aerodynamic–Structural Break-Even Analysis of Adaptive Trailing-Edge Camber: A Computational Investigation of the Cessna 172P"
+authors:
+  - family-names: "Nthoyiwa"
+    given-names: "Julian"
+license: MIT
